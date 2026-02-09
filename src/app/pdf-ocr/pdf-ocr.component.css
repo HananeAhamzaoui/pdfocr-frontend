@@ -1,0 +1,162 @@
+.pdf-container {
+  max-width: 950px;
+  margin: 40px auto;
+  padding: 35px;
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.06);
+}
+
+/* ===========================
+   TITLES
+=========================== */
+
+.pdf-container h2 {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #1f2937;
+}
+
+.pdf-container h3 {
+  margin-top: 35px;
+  font-size: 18px;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 8px;
+  color: #374151;
+}
+
+.pdf-container h4 {
+  margin-top: 20px;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+  padding: 12px 14px;
+  border-radius: 10px;
+  color: #1e40af;
+  font-weight: 600;
+  border-left: 4px solid #2563eb;
+}
+
+/* ===========================
+   LABELS
+=========================== */
+
+.pdf-container label {
+  display: block;
+  font-weight: 600;
+  margin-top: 14px;
+  margin-bottom: 6px;
+  font-size: 13px;
+  color: #374151;
+}
+
+/* ===========================
+   INPUTS
+=========================== */
+
+.pdf-container select,
+.pdf-container input[type="file"],
+.pdf-container input,
+.pdf-container textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  background: #f9fafb;
+  box-sizing: border-box;
+}
+
+.pdf-container input:focus,
+.pdf-container select:focus,
+.pdf-container textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.pdf-container textarea {
+  resize: vertical;
+  font-family: monospace;
+}
+
+.fields-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.field-item {
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===========================
+   BUTTONS
+=========================== */
+
+.pdf-container button {
+  padding: 10px 20px;
+  border: none;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+  margin-right: 10px;
+}
+
+.pdf-container button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.25);
+}
+
+.pdf-container button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+/* ===========================
+   STEP INDICATOR
+=========================== */
+
+.pdf-container p {
+  margin-top: 15px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #6b7280;
+}
+
+/* ===========================
+   SECTIONS CARD STYLE
+=========================== */
+
+.pdf-container form > div {
+  background: #ffffff;
+  border: 1px solid #f1f5f9;
+  padding: 18px;
+  border-radius: 12px;
+  margin-bottom: 18px;
+  transition: 0.2s;
+}
+
+.pdf-container form > div:hover {
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.05);
+}
+
+/* ===========================
+   DIVIDERS
+=========================== */
+
+.pdf-container hr {
+  margin: 30px 0;
+  border: none;
+  border-top: 1px solid #e5e7eb;
+}

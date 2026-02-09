@@ -1,0 +1,62 @@
+<div class="pdf-container">
+  <h2>PDF OCR Reader</h2>
+
+  <label>Company</label>
+  <select [(ngModel)]="selectedCompany">
+    <option value="sanlam">Sanlam</option>
+    <option value="rma">RMA</option>
+    <option value="matu">MATU</option>
+    <option value="atlanta">Atlanta</option>
+  </select>
+
+  <br /><br />
+
+  <input type="file" (change)="onFileSelected($event)" />
+
+  <br /><br />
+
+  <button (click)="upload()" [disabled]="loading">
+    {{ loading ? "Processing..." : "Upload PDF" }}
+  </button>
+
+  <hr />
+
+  <h3>Structured Data</h3>
+
+  <form *ngIf="form && steps.length" [formGroup]="form">
+    <div *ngFor="let section of steps[currentStep]" [formGroupName]="section">
+      <h4>{{ section }}</h4>
+
+      <div class="fields-grid">
+        <div
+          class="field-item"
+          *ngFor="let field of getKeys(resultData[section])"
+        >
+          <label>{{ field }}</label>
+          <input [formControlName]="field" />
+        </div>
+      </div>
+    </div>
+
+    <br />
+
+    <button type="button" (click)="prevStep()" [disabled]="currentStep === 0">
+      Previous
+    </button>
+
+    <button
+      type="button"
+      (click)="nextStep()"
+      [disabled]="currentStep === steps.length - 1"
+    >
+      Next
+    </button>
+
+    <p>Step {{ currentStep + 1 }} / {{ steps.length }}</p>
+  </form>
+
+  <hr />
+
+  <h3>Full OCR Text</h3>
+  <p>{{ fullText }}</p>
+</div>
